@@ -1,16 +1,24 @@
-# React + Vite
+# 🛍️ FOREVER | Menú para E-commerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**FOREVER** es un proyecto desarrollado con **React** que representa el menú principal de un e-commerce moderno y elegante.  
+Está pensado como una base visual y funcional para una tienda online, priorizando la experiencia del usuario y un diseño limpio y atractivo.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Características
 
-## React Compiler
+- ⚛️ Construido con **React**
+- 🎨 Diseño moderno y atractivo
+- 🧭 Navegación clara y organizada
+- 🛒 Enfocado en la experiencia de usuario para e-commerce
+- 🧩 Estructura lista para escalar (categorías, carrito, usuario, etc.)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧑‍💻 Tecnologías Utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React**
+- **JavaScript (ES6+)**
+- **CSS / CSS Modules**
+- **HTML5**
+
